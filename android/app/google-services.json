@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "249471643614",
+    "project_id": "flufire-19769",
+    "storage_bucket": "flufire-19769.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249471643614:android:aa00a7ccfefbe62e33374f",
+        "android_client_info": {
+          "package_name": "com.example.movielistapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "249471643614-va5pu1jeva4rfooil66m8tui9l9lopj0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.movielistapp",
+            "certificate_hash": "e614b8b5b3f08df997042489c222e2cbea8d74de"
+          }
+        },
+        {
+          "client_id": "249471643614-9c3u202mq059pcv0hl3sfjs9ermpud60.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVDPyvknkbktFTDWqmVozsb-hgkmQZZP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "249471643614-9c3u202mq059pcv0hl3sfjs9ermpud60.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "249471643614-4csmkimjlde0960k9vl6dsrsgkfo6us1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.movielistapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
